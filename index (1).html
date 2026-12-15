@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La vie en mieux</title>
+<meta name="claude:search" content="Support de pitch mobile pour le film « La vie en mieux », présenté comme le profil d'une influenceuse sur un réseau social fictif. Neuf publications en carrousel résument l'histoire ; en descendant, un nuage orange traverse l'écran et révèle le pitch complet sur fond blanc avec la note d'intention. Univers bleu pervenche et orange.">
+<meta name="theme-color" content="#A9B6FF">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.2.9/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.2.9/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/source-serif-4@5.2.9/400-italic.css">
+<style>
+:root{color-scheme:light;--perv:#A9B6FF;--perv2:#DDE2FF;--perv3:#F1F3FF;--or:#FF8A1F;--rust:#B94700;--nuit:#1E22AA;--ink:#14165E;--mute:#6B6FA8;--f:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--b:var(--f)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--perv);color:var(--ink);font:16px/1.5 var(--b);overflow-x:clip}
+.top,.stats b,.who h2,.tile em,.tile .n,.sl .cap,.txt .k{font-family:var(--f)}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+button:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+#app{max-width:440px;margin:0 auto;min-height:100dvh;background:var(--perv3);position:relative}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+
+
+<!-- ========== PROFIL ========== -->
+<style>
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:calc(12px + env(safe-area-inset-top)) 16px 10px;background:color-mix(in srgb,var(--perv3) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-weight:600;font-size:19px}
+.top span{margin-left:auto;font-size:13px;font-weight:500;color:var(--mute)}
+.prof{padding:8px 16px 0}
+.ph{display:flex;align-items:center;gap:18px}
+.av{flex:none;width:88px;height:88px;border-radius:50%;padding:3px;background:conic-gradient(var(--or),var(--perv),var(--or))}
+.av>div{position:relative;width:100%;height:100%;border-radius:50%;border:3px solid var(--perv3);display:grid;place-items:center;font-size:36px;font-weight:600;color:#fff;background:var(--or);overflow:hidden}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stats{display:flex;flex:1;justify-content:space-around;text-align:center}
+.stats b{display:block;font-size:19px;font-weight:600}
+.stats span{font-size:13px;color:var(--mute)}
+.who{margin-top:12px}
+.who h2{margin:0;font-size:17px;font-weight:500;display:flex;align-items:center;gap:6px}
+.who p{margin:2px 0 0;font-size:15px;white-space:pre-line}
+.cert{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--nuit);color:#fff;font-size:11px}
+.dl{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;min-height:44px;border-radius:12px;background:var(--nuit);color:#fff;font-weight:600;font-size:15px;text-decoration:none}
+.dl svg{width:18px;height:18px}
+.acts{display:flex;gap:8px;margin-top:12px}
+.acts span{flex:1;text-align:center;height:36px;line-height:36px;border-radius:12px;background:#fff;font-size:14px;font-weight:500}
+.acts span:first-child{background:var(--nuit);color:#fff}
+.howto{display:flex;align-items:center;gap:10px;margin:16px 16px 10px;padding:10px 14px;border-radius:14px;background:#fff;font-size:14px;color:var(--mute)}
+.howto b{color:var(--ink);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.tile{position:relative;aspect-ratio:4/5;overflow:hidden;display:block;width:100%;text-align:left}
+.tile .n{position:absolute;top:8px;left:8px;z-index:2;font-size:12px;font-weight:600;background:#fffd;color:var(--nuit);border-radius:99px;padding:1px 8px}
+.tile .cr{position:absolute;top:8px;right:8px;z-index:2;width:18px;height:18px}
+.tile em{position:absolute;left:8px;right:8px;bottom:8px;z-index:2;font-style:normal;font-weight:600;font-size:clamp(11px,3.1vw,13px);line-height:1.15;color:var(--nuit);overflow-wrap:anywhere}
+.tile.hasimg em{color:#fff;text-shadow:0 1px 8px #0006}
+/* emplacements image */
+.slot{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;text-align:center;padding:12px;color:var(--nuit);background:repeating-linear-gradient(135deg,transparent 0 14px,#ffffff40 14px 15px),var(--bg,var(--perv2))}
+.slot b{font-size:12px;font-weight:600;letter-spacing:.02em;background:#fff;border-radius:99px;padding:2px 10px}
+.slot small{font-size:12px;line-height:1.25;max-width:24ch;opacity:.8}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot img.pano{right:auto;width:300%;max-width:none}
+.tile .slot small{display:none}
+.tile .slot b{display:none}
+</style>
+<header class="top">la vie en mieux</header>
+<section aria-label="Profil d'Anastasia">
+  <div class="prof">
+    <div class="ph">
+      <div class="av"><div>A<img data-img="img/avatar.jpg" alt=""></div></div>
+      <div class="stats"><div><b>29</b><span>ans</span></div><div><b>Millions</b><span>d’abonnés</span></div><div><b>1</b><span>livre</span></div></div>
+    </div>
+    <div class="who">
+      <h2>Anastasia <span class="cert">✓</span></h2>
+      <p>Première influenceuse française ✨
+Deviens la meilleure version de toi-même.
+📖 « La vie en mieux », mon livre. Lancement en direct.</p>
+    </div>
+    <a class="dl" href="la-vie-en-mieux-pitch.pdf" download="La vie en mieux - Pitch.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Télécharger le pitch (PDF)</a>
+  </div>
+  <div class="howto"><span><b>Touchez une publication</b>, faites glisser pour lire la suite.</span></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- ========== TRANSITION NUAGE ========== -->
+<style>
+#trans{position:relative;height:260vh}
+.stk{position:sticky;top:0;height:100dvh;overflow:hidden;display:grid;place-items:center;background:var(--perv3)}
+.stk .cue{position:absolute;top:22%;left:0;right:0;text-align:center;font-weight:600;font-size:24px;color:var(--nuit);line-height:1.15;padding:0 24px}
+.stk .cue small{display:block;font-size:15px;font-weight:400;color:var(--mute);margin-top:8px}
+.stk .arrow{display:inline-block;margin-top:14px;font-size:22px;animation:bob 1.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+#cloud{position:absolute;top:50%;left:50%;width:78vw;max-width:340px;will-change:transform}
+#cloud svg,#cloud img{display:block;width:100%;height:auto}
+</style>
+<section id="trans" aria-hidden="true">
+  <div class="stk" id="stk">
+    <div class="cue" id="cue">L’histoire complète<small>Continuez à descendre</small><span class="arrow">↓</span></div>
+    <div id="cloud"><img data-img="img/nuage.png" alt=""><svg id="cloudSvg" viewBox="0 0 200 135">
+      <defs><radialGradient id="cg" cx="38%" cy="30%" r="78%"><stop offset="0" stop-color="#FFC27A"/><stop offset=".5" stop-color="#FF8A1F"/><stop offset="1" stop-color="#E8690A"/></radialGradient>
+      <filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation=".7"/></filter></defs>
+      <path fill="url(#cg)" filter="url(#soft)" d="M28 104 C8 104 2 82 18 72 C8 52 30 36 50 44 C54 20 86 10 104 28 C116 10 150 14 154 40 C178 34 196 56 186 76 C200 90 186 112 166 108 C158 124 128 126 116 112 C102 126 72 126 62 110 C46 122 26 118 28 104 Z"><animate attributeName="d" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="M28 104 C8 104 2 82 18 72 C8 52 30 36 50 44 C54 20 86 10 104 28 C116 10 150 14 154 40 C178 34 196 56 186 76 C200 90 186 112 166 108 C158 124 128 126 116 112 C102 126 72 126 62 110 C46 122 26 118 28 104 Z;M30 102 C6 100 4 78 22 70 C12 46 36 32 54 42 C60 16 90 12 106 32 C120 12 152 18 152 44 C180 38 194 60 182 78 C198 94 182 114 162 106 C152 124 124 122 114 110 C98 124 70 122 60 108 C44 120 22 114 30 102 Z;M26 100 C10 106 0 84 16 74 C10 50 32 38 48 46 C56 24 84 14 100 30 C118 14 148 20 150 42 C174 30 198 58 188 74 C202 92 190 110 170 110 C156 126 130 120 118 114 C104 122 74 128 64 112 C48 126 22 118 26 100 Z;M28 104 C8 104 2 82 18 72 C8 52 30 36 50 44 C54 20 86 10 104 28 C116 10 150 14 154 40 C178 34 196 56 186 76 C200 90 186 112 166 108 C158 124 128 126 116 112 C102 126 72 126 62 110 C46 122 26 118 28 104 Z"/></path>
+      <ellipse cx="78" cy="48" rx="22" ry="9" fill="#fff" opacity=".22" filter="url(#soft)"/>
+    </svg></div>
+  </div>
+</section>
+
+<!-- ========== LE PITCH ========== -->
+<style>
+#pitch{--l:30px;background:#fff repeating-linear-gradient(transparent 0 calc(var(--l) - 1px),#dfe1e6 calc(var(--l) - 1px) var(--l));background-position:0 -3px;color:#1b1b1b;font:16.5px/var(--l) 'Source Serif 4',Georgia,'Times New Roman',serif;padding:calc(var(--l)*2) 20px calc(var(--l)*3) 46px;position:relative}
+#pitch::before{content:"";position:absolute;top:0;bottom:0;left:32px;width:1px;background:#e6c9c9}
+#pitch h1,#pitch h2{font:600 16.5px/var(--l) 'Source Serif 4',Georgia,serif;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;margin:var(--l) 0 0;color:#1b1b1b}
+#pitch h1{margin:0}
+#pitch .by{margin:0;font-style:italic}
+#pitch p{margin:0 0 var(--l)}
+#pitch h2+p{margin-top:var(--l)}
+#pitch mark{background:none;color:inherit}
+.note{margin-top:var(--l)}
+.cred{margin-top:var(--l)}
+.cred div{display:flex;justify-content:space-between;gap:14px}
+.cred span:last-child{text-align:right}
+.ph0{color:#1b1b1b;opacity:.55}
+.up{margin-top:var(--l)}
+.up button{font:inherit;text-decoration:underline;min-height:44px;line-height:var(--l)}
+</style>
+<article id="pitch">
+  <h1>La vie en mieux</h1>
+  <p class="by">Un film écrit par Clara Gabion</p>
+  <div id="story"></div>
+  <div class="note" id="note"></div>
+  <div class="up"><a href="la-vie-en-mieux-pitch.pdf" download="La vie en mieux - Pitch.pdf" style="color:inherit">Télécharger le pitch en PDF</a><br><button id="toTop">Revenir au profil</button></div>
+</article>
+
+<!-- ========== CARROUSEL ========== -->
+<style>
+.ov{position:fixed;inset:0;z-index:60;display:none;justify-content:center;background:#0b0c36d9;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ov.on{display:flex;animation:fi .25s}
+@keyframes fi{from{opacity:0}}
+.sheet{width:100%;max-width:440px;height:100%;overflow-y:auto;background:var(--perv3);display:flex;flex-direction:column}
+.sh{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 10px 10px 16px}
+.sh .mini{flex:none;width:34px;height:34px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:600}
+.sh b{flex:1;font-weight:600;line-height:1.15}
+.sh b small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.x{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;font-size:18px}
+.car{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.sl{flex:0 0 100%;scroll-snap-align:start;position:relative;aspect-ratio:2/3;max-height:68dvh;overflow:hidden}
+.txt{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:28px 26px;background:var(--bg)}
+.txt .k{font-size:13px;font-weight:600;opacity:.7;margin-bottom:10px}
+.txt p{margin:0;font-size:clamp(20px,5.6vw,24px);line-height:1.3;font-weight:500;letter-spacing:-.01em}
+.txt.dark{color:#fff}
+.txt svg{position:absolute;right:-24px;bottom:28px;width:130px;opacity:.22}
+.card{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 6px 24px #0002}
+.card .k{font-family:var(--f);font-weight:600;font-size:13px;color:var(--or);margin-bottom:4px}
+.card p{margin:0;font-size:17px;line-height:1.38;color:var(--ink)}
+.sl .cap{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 18px;background:linear-gradient(transparent,#0007);color:#fff;font-weight:600;font-size:26px;line-height:1.05;z-index:2}
+.nav{flex:none;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--nuit);font-size:20px}
+.nav[disabled]{opacity:.3}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+.dots{display:flex;gap:5px;justify-content:center}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--perv);transition:.2s}
+.dots i.on{background:var(--nuit);width:16px;border-radius:3px}
+.pb{padding:6px 16px 30px}
+.pb p{margin:6px 0 0;font-size:15px}
+.pb b{font-weight:600}
+.pn{display:flex;gap:10px;padding:0 16px calc(20px + env(safe-area-inset-bottom));margin-top:auto}
+.pn button{flex:1;min-height:48px;border-radius:14px;background:#fff;font-weight:500;color:var(--nuit)}
+.pn button[disabled]{opacity:.35}
+</style>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Publication"><div class="sheet" id="sheet"></div></div>
+
+</div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+
+const CL='<svg viewBox="0 0 52 36" aria-hidden="true"><g fill="currentColor"><circle cx="26" cy="16" r="12"/><circle cx="14" cy="22" r="9"/><circle cx="38" cy="22" r="9"/><rect x="14" y="20" width="24" height="11" rx="5"/></g></svg>';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- LES 9 POSTS : points clés du pitch ----------
+   Image de couverture de chaque post : img/01.jpg ... img/09.jpg (format 4:5, 1080×1350) */
+const P=[
+ {ch:'#LA_VIE_DE_RÊVE',t:'Anastasia',bg:'#FFD9B8',img:'L’appartement parfait, Anastasia en story, Naël ailleurs',s:[
+   ['La reine du feel good','29 ans. Première influenceuse française. Elle explique à des millions de gens comment devenir la meilleure version d’eux-mêmes. À force de côtoyer les étoiles, elle est devenue la pire version d’elle-même.','#A9B6FF'],
+   ['Derrière le feed','Son couple « goal » avec Naël est au bord de l’implosion. Monique, son assistante, frôle le burn-out. Mais ça ne se voit pas sur Instagram.','#FF9EC7']]},
+ {ch:'#LA_VIE_DE_RÊVE',t:'Le live',bg:'#FFC08A',img:'Le plateau du live et son nuage orange géant',s:[
+   ['Le livre','Elle sort « La vie en mieux » et veut devenir une autrice respectée. Pour le lancement : un show en direct partout, dans un décor digne du Super Bowl.','#FFD23F'],
+   ['Au pic de l’audience','Le nuage orange géant du décor se décroche. Anastasia meurt en direct, devant des millions de personnes.','#FF8A1F']]},
+ {ch:'#LA_SALLE_D’ATTENTE',t:'Le hall',bg:'#FFF4DE',img:'Le hall blanc, la porte colorée, les MOMO',s:[
+   ['De l’autre côté','Un grand hall blanc, une immense porte et des employés tous identiques, les MOMO. Derrière : un mélange entre son feed et une agence Pôle emploi, avec beaucoup trop de gommettes.','#DDE2FF'],
+   ['Sidi','Le gardien vient d’être nommé. Il a tout décoré en s’inspirant de sa plus grande idole : Anastasia.','#1E22AA']]},
+ {ch:'#LA_SALLE_D’ATTENTE',t:'La balance',bg:'#D6F2E1',img:'La salle d’attente pleine de gommettes et la balance',s:[
+   ['La règle','Ici, on pèse les âmes. Plus elles s’accrochent à leur ancienne vie, plus elles sont lourdes. Trop lourdes, elles ne passent pas.','#A9B6FF'],
+   ['Anastasia','Elle monte sur la balance. Le chiffre explose. On lui donne un compteur pour suivre son poids en direct.','#FF8A1F']]},
+ {ch:'#LA_MISSION_SAUVETAGE',t:'Monique',bg:'#E4E5F2',img:'Le salon de Monique et le fantôme d’Anastasia',s:[
+   ['Une mission à sa hauteur','Pour patienter, les âmes reçoivent des missions. Anastasia devient guide sur Terre : elle doit aider une vivante.','#DDE2FF'],
+   ['Monique','Son ancienne assistante. Sans travail, en pleine rupture amicale, elle ne quitte plus son canapé. Elle seule peut voir Anastasia.','#1E22AA']]},
+ {ch:'#LA_MISSION_SAUVETAGE',t:'Le plan',bg:'#FFD0E4',img:'La table de travail du deuxième livre',s:[
+   ['Une image à sauver','Sa mort est devenue un mème. Les critiques du livre sont assassines. Même morte, Anastasia refuse d’avoir une mauvaise image.','#FF9EC7'],
+   ['Le deuxième livre','Un livre « écrit avant sa mort ». Monique l’écrira, et pour une fois son nom sera sur la couverture.','#FFD23F']]},
+ {ch:'#LA_MISS_IMPARFAITE',t:'Les hommages',bg:'#FFE9A8',img:'Les entretiens pour les hommages',s:[
+   ['Gagner du temps','Pour compléter le livre, Monique recueille les hommages des proches d’Anastasia.','#FFD23F'],
+   ['Le verdict','Odieuse. Méprisante. Personne n’a de mot gentil. Anastasia assiste à tous les entretiens.','#1E22AA']]},
+ {ch:'#LA_MISS_IMPARFAITE',t:'Naël',bg:'#C9D1FF',img:'Naël et Monique sur un banc',s:[
+   ['Le seul vraiment triste','Naël raconte ses défauts, mais aussi ce qu’elle cachait au monde et qui la rendait unique.','#A9B6FF'],
+   ['Monique renaît','Elle reprend goût à l’écriture, se rapproche de Naël, écrit un livre de plus en plus sincère.','#7ED9A4']]},
+ {ch:'#LE_POINT_DE_NON_RETOUR',t:'Le contrôle',bg:'#FFD9B8',img:'Le compteur qui grimpe dans la salle d’attente',s:[
+   ['Anastasia recommence','Elle a peur de disparaître de leurs vies. Elle reprend le contrôle, quitte à faire capoter le contrat. Son compteur grimpe.','#FF8A1F'],
+   ['L’enjeu','Cette fois, ce ne sont plus des gens derrière un écran qu’elle peut blesser. Ce sont les gens qu’elle connaît vraiment.','#1E22AA']]}
+];
+const nn=i=>String(i+1).padStart(2,'0');
+const DARK=['#1E22AA','#FF8A1F'];
+const FY=['50%','45%','5%','35%','50%','50%','50%','55%','25%']; // cadrage vertical de chaque image dans le carrousel
+const slot=(i,desc,bg,part=-1)=>`<div class="slot" style="--bg:${bg}"><b>IMAGE ${nn(i)}${part>0?' · '+(part+1)+'/3':''}</b>${part>0?'':`<small>${esc(desc)}</small>`}<img ${part<0?'':`class="pano" style="left:${-100*part}%;object-position:50% ${FY[i]}"`} data-img="img/${nn(i)}.jpg" alt=""></div>`;
+
+$('#grid').innerHTML=P.map((p,i)=>`<button class="tile" data-i="${i}" aria-label="Publication ${i+1} : ${esc(p.ch)}, ${esc(p.t)}">${slot(i,p.img,p.bg)}<span class="n">${nn(i)}</span><svg class="cr" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="13" height="16" rx="3" fill="#fff"/><rect x="3" y="6" width="13" height="16" rx="3" fill="#fff" stroke="#0003"/></svg><em>${esc(p.ch).replace(/_/g,'_<wbr>')}</em></button>`).join('');
+
+/* images : si le fichier existe, il remplace l'emplacement */
+function loadImgs(root){root.querySelectorAll('img[data-img]').forEach(im=>{im.addEventListener('error',()=>{if(im.src.includes('/img/')){im.src=im.src.replace('/img/','/')}else im.remove()});im.addEventListener('load',()=>{const s=im.closest('.slot');if(s){s.querySelectorAll('b,small').forEach(e=>e.style.visibility='hidden');const t=im.closest('.tile');if(t)t.classList.add('hasimg')}if(im.closest('#cloud'))$('#cloudSvg').remove()},{once:true});im.src=im.dataset.img;im.removeAttribute('data-img')})}
+loadImgs(document);
+
+/* ---------- CARROUSEL ---------- */
+let cur=0;
+function open(i){
+  cur=i;const p=P[i];
+  const slides=[`<div class="sl">${slot(i,p.img,p.bg,0)}<div class="cap"><small style="display:block;font-size:13px;opacity:.85;margin-bottom:4px">${esc(p.ch)}</small>${esc(p.t)}</div></div>`].concat(p.s.slice(0,2).map(([k,t],j)=>`<div class="sl">${slot(i,p.img,p.bg,j+1)}<div class="card"><div class="k">${esc(k)}</div><p>${esc(t)}</p></div></div>`));
+  $('#sheet').innerHTML=`<div class="sh"><span class="mini">A</span><b>anastasia<small>${esc(p.ch)} · ${nn(i)}/09</small></b><button class="x" id="cx" aria-label="Fermer">✕</button></div>
+  <div class="car"><div class="track" id="track">${slides.join('')}</div></div>
+  <div class="bar"><button class="nav" id="nl" aria-label="Diapositive précédente">‹</button><div class="dots" id="dots">${slides.map((_,k)=>`<i class="${k?'':'on'}"></i>`).join('')}</div><button class="nav" id="nr" aria-label="Diapositive suivante">›</button></div>
+  <div class="pn"><button id="pp" ${i?'':'disabled'}>← Publication ${nn(Math.max(0,i-1))}</button><button id="pnx" ${i<8?'':'disabled'}>Publication ${nn(Math.min(8,i+1))} →</button></div>`;
+  loadImgs($('#sheet'));
+  $('#ov').classList.add('on');document.body.style.overflow='hidden';
+  const tr=$('#track'),n=slides.length;
+  const idx=()=>Math.round(tr.scrollLeft/tr.clientWidth);
+  const sync=()=>{const k=idx();[...$('#dots').children].forEach((d,j)=>d.classList.toggle('on',j===k));$('#nl').disabled=k===0;$('#nr').disabled=k===n-1};
+  tr.addEventListener('scroll',sync,{passive:true});sync();
+  const to=k=>tr.scrollTo({left:k*tr.clientWidth,behavior:'smooth'});
+  $('#nl').onclick=()=>to(Math.max(0,idx()-1));
+  $('#nr').onclick=()=>to(Math.min(n-1,idx()+1));
+  $('#cx').onclick=close;
+  $('#pp').onclick=()=>open(i-1);
+  $('#pnx').onclick=()=>open(i+1);
+  $('#sheet').scrollTop=0;
+}
+function close(){$('#ov').classList.remove('on');document.body.style.overflow=''}
+$('#grid').onclick=e=>{const t=e.target.closest('.tile');if(t)open(+t.dataset.i)};
+$('#ov').onclick=e=>{if(e.target.id==='ov')close()};
+document.addEventListener('keydown',e=>{if(!$('#ov').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')$('#nr').click();if(e.key==='ArrowLeft')$('#nl').click()});
+
+/* ---------- TRANSITION : le nuage passe ---------- */
+const tr=$('#trans'),cloud=$('#cloud'),cue=$('#cue'),stk=$('#stk');
+function onScroll(){
+  const r=tr.getBoundingClientRect(),vh=innerHeight,span=r.height-vh;
+  const k=Math.min(1,Math.max(0,-r.top/span));
+  // le nuage dérive depuis la gauche en ondulant, grossit jusqu'à couvrir l'écran, puis s'efface sur la page blanche
+  const e=Math.min(1,k/.55),x=-120*(1-e)**2,y=Math.sin(k*5)*6-14*(1-e),rot=(1-e)*-8+Math.sin(k*4)*2;
+  const sc=1+Math.pow(Math.min(1,k/.66),2.4)*10;
+  cloud.style.transform=`translate(calc(-50% + ${x}vw),calc(-50% + ${y}vh)) rotate(${rot}deg) scale(${sc})`;
+  cloud.style.opacity=k<.74?1:Math.max(0,1-(k-.74)/.14);
+  stk.style.background=k>.64?'#fff':'';
+  cue.style.opacity=Math.max(0,1-k*4);
+}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+
+/* ---------- LE PITCH (texte de Clara, coquilles corrigées) ---------- */
+const STORY=[
+ ['#LA_VIE_DE_RÊVE',[
+  'ANASTASIA elle a 29 ans et elle a déjà tout. Première influenceuse française. Sa spécialité c’est le développement personnel. En gros, elle explique à des millions de gens comment devenir la meilleure version d’eux-mêmes. Le problème, c’est qu’à force de côtoyer les étoiles, <mark>elle est devenue la pire version d’elle-même.</mark>',
+  'Son couple « goal » avec NAËL est au bord de l’implosion. Ses amis n’en peuvent plus de ses caprices. Et MONIQUE, son assistante, frôle le burn-out. Mais tout ça, évidemment, ça ne se voit pas sur Instagram.',
+  'Anastasia est à un tournant de sa carrière. Elle va sortir un livre qui regroupe ses meilleurs conseils et qu’elle a modestement intitulé « La vie en mieux ». Cette fois, elle veut qu’on la prenne au sérieux. Plus question d’être juste une influenceuse qui vend des crèmes et des codes promo : elle veut devenir une autrice respectée.',
+  'Pour la sortie, elle organise un immense show avec invités triés sur le volet, diffusion en direct sur toutes les plateformes et un décor digne du Super Bowl. Anastasia assure le spectacle et l’audience ne fait que grimper. Quand elle atteint son pic, la pièce maîtresse du décor, un immense nuage orange, se décroche et tombe sur l’influenceuse.',
+  '<span>Anastasia meurt en direct, devant des millions de personnes.</span>']],
+ ['#LA_SALLE_D’ATTENTE',[
+  'Elle rouvre les yeux dans un grand hall blanc hyper lumineux qui donne sur une immense porte. Autour d’elle, des gens apparaissent les uns après les autres et ils ont l’air autant désorientés qu’elle. Des dizaines d’employés qui sont tous identiques orientent les nouveaux arrivants. On les appelle les MOMO. Un d’eux explique à Anastasia qu’elle est morte. Sauf que c’est absolument hors de question : Anastasia elle a plein de trucs à faire et mourir c’est pas dans son agenda. Il faut une petite armée de MOMO pour la faire entrer de force.',
+  'Derrière la porte, elle découvre une salle d’attente complètement improbable. <mark>Un mélange entre son feed Instagram et une agence Pôle emploi.</mark> Guichets, tickets numérotés, chaises inconfortables mais aussi cours de pilates, machine à matcha et atelier de journaling. Le tout dans un décor ultra-coloré qui semble avoir été réalisé par une classe de maternelle à qui on aurait donné beaucoup trop de gommettes.',
+  'À la tête de cette merveille : SIDI. Il vient d’être nommé gardien et il est très fier de ce qu’il a fait. Pour décorer sa salle, il s’est inspiré de sa plus grande idole : Anastasia. Donc, quand elle débarque, il est surexcité. Elle, beaucoup moins.',
+  'Ici, on pèse les âmes. <mark>Plus elles s’accrochent à leur ancienne vie, plus elles sont lourdes.</mark> Et tant qu’elles sont trop lourdes, elles ne peuvent pas passer de l’autre côté. Anastasia monte sur la balance et le chiffre explose. On lui donne même un petit compteur personnel pour suivre l’évolution de son poids en direct.']],
+ ['#LA_MISSION_SAUVETAGE',[
+  'Personne n’a envie de rester assis à attendre sans rien faire pendant des plombes, alors on donne des missions aux âmes pour les occuper le temps qu’elles perdent du poids. Ça va de détartrer la machine à matcha à dépoussiérer les balances. Mais y a aucun monde où Anastasia elle vide les poubelles, alors elle veut une mission à sa hauteur. Sidi lui trouve une mission sur Terre. Elle va devenir guide et aider une personne vivante qui traverse une mauvaise passe. Pour une femme qui a construit sa carrière en donnant des conseils pour être heureux, ça devrait être facile. La personne qu’on lui confie, Anastasia la connaît très bien. C’est Monique, son ancienne assistante.',
+  'Depuis la mort d’Anastasia, Monique elle a plus de travail et elle traverse une douloureuse rupture amicale qui l’a mise à terre. Résultat : elle ne quitte plus son canapé. Quand Anastasia apparaît au milieu de son salon, c’est la panique. Monique part en courant. La relation mort-vivant commence pas très bien, mais la bonne nouvelle c’est qu’elle a réussi à la faire sortir de chez elle.',
+  'À part Monique, personne ne peut la voir. Et même si elle peut interagir avec les autres en faisant bouger des objets, effrayer les voisins c’est drôle cinq minutes. Elle commence à s’ennuyer. L’influenceuse profite de ce temps seule pour aller vérifier que les gens la pleurent correctement. Elle retourne devant le studio où elle a enregistré son live et elle y trouve des centaines de fans qui déposent des fleurs. Ils sont dévastés. Anastasia est ravie. Sur Internet, en revanche, c’est moins glorieux : sa mort est devenue un mème et les critiques de son livre sont assassines, même si les ventes explosent. C’est une catastrophe. <mark>Même si elle est morte, Anastasia refuse d’avoir une mauvaise image.</mark>']],
+ ['#LA_MISS_IMPARFAITE',[
+  'Et là elle a une idée. Publier un deuxième livre, qu’elle aurait écrit avant de mourir. Le problème, c’est que ce livre n’existe pas. Mais Monique, elle, est vivante, du coup elle pourrait l’écrire !',
+  'Première étape : elle retrouve Monique, qui a de moins en moins peur, puis elle lui expose son plan. Monique refuse d’abord de redevenir son larbin. Mais l’influenceuse lui propose d’apparaître comme coautrice. Elle se laisse tenter : pour une fois, son nom pourrait apparaître sur la couverture. La maison d’édition est ravie en apprenant qu’il existe un manuscrit inédit. Sauf qu’elles n’ont toujours pas une seule page.',
+  'Pour gagner du temps, Monique propose de rassembler des hommages venant des proches d’Anastasia pour compléter le livre. Elle imagine des témoignages émouvants mais elle récolte surtout des récits pas très flatteurs sur l’influenceuse, qui est dépeinte comme odieuse et méprisante. Anastasia assiste à tous les entretiens. Autant dire que c’est sportif pour Monique.',
+  'Monique décide d’aller voir NAËL. Même si leur couple était pas au top, lui au moins il est vraiment triste. Mais il ne raconte pas la femme parfaite qu’on pouvait voir sur les réseaux. Il parle de leurs problèmes, de ses défauts mais aussi de <mark>ce qu’elle cachait au monde et qui la rendait unique.</mark> Pour Anastasia, c’est aussi bouleversant qu’insupportable. Monique s’avère être d’un grand soutien.']],
+ ['#LE_POINT_DE_NON_RETOUR',[
+  'Pendant qu’Anastasia fait des allers-retours dans le monde des morts, Monique reprend goût à la vie. Elle prend plaisir à écrire et une vraie amitié se crée avec Naël. Mais quand elle recroise son ancienne meilleure amie, toute sa peine remonte. Anastasia découvre enfin la vie intérieure de cette femme à laquelle elle ne s’était jamais intéressée.',
+  'Et là, tout se complique. Monique veut écrire un livre de plus en plus sincère, qui ressemble de moins en moins à l’hommage qu’Anastasia voulait commander. Et plus Naël et Monique se rapprochent, plus Anastasia a peur de disparaître de leurs vies. Alors elle recommence à contrôler. Quitte à faire capoter le contrat d’édition. À chacune de ses visites dans la salle d’attente, le chiffre sur son compteur augmente.',
+  'Anastasia était censée aider Monique. Elle risque maintenant de détruire la seule chose qui lui redonnait envie d’avancer. <span>Et cette fois, ce ne sont plus des gens derrière un écran qu’elle peut blesser. Ce sont les gens qu’elle connaît vraiment.</span>']]
+];
+const NOTE=[
+ 'J’ai longtemps été de l’autre côté de l’écran. Celle qui regarde la vie des autres en se disant que la sienne est moins belle, moins intense, moins réussie. Et pourtant, je travaille dans l’image. Je sais à quel point on peut fabriquer une réalité. Ça ne m’empêche pas de me faire avoir, parfois, par les vies parfaites qu’on nous vend.',
+ 'Ce qui me fascine, ce sont ces liens qu’on crée avec des personnes qu’on ne connaît pas, mais dont on a l’impression de partager l’intimité. On connaît leurs habitudes, leur couple, leurs petits rituels. J’ai déjà été triste en apprenant la rupture d’un couple d’influenceurs. Heureuse pour une créatrice de contenu qui lançait sa marque. C’est étrange, cette émotion réelle pour une relation qui n’existe que d’un seul côté.',
+ 'Je ne veux pas faire un film qui dit que les réseaux sociaux sont mauvais. Ça serait trop simple, et ce n’est pas ce que je pense. Ce qui m’intéresse, c’est le moment où l’image prend tellement de place qu’elle nous éloigne de nous-mêmes et des autres. De ce qui arrive quand on passe plus de temps à montrer sa vie qu’à la vivre. Et aussi de toute cette industrie du développement personnel qui nous promet une version idéale de nous-mêmes.',
+ 'Mais il y a un deuxième sujet, beaucoup plus personnel. Cette année, j’ai traversé plusieurs crises personnelles qui ont bouleversé mes repères : ruptures amoureuses, amicales et familiales. À un moment, j’ai eu le sentiment qu’une version de moi devait disparaître pour que je puisse avancer.',
+ 'Anastasia croit qu’il faut être exceptionnelle pour être aimée. Monique, à l’inverse, pense qu’il faut être irréprochable et ne jamais déplaire. Deux façons différentes de se cacher derrière un masque.',
+ 'Anastasia doit faire le deuil de sa vie mais surtout du personnage qu’elle s’était construit. C’est tout le paradoxe de « La vie en mieux » : <mark>il aura fallu qu’Anastasia meure pour qu’elle apprenne à vivre.</mark>'
+];
+// textes fixes écrits ici (aucune donnée externe) : le balisage <mark> est voulu
+$('#story').innerHTML=STORY.map(([h,ps])=>`<h2>${h.replace(/^#/,'').replace(/_/g,' ')}</h2>${ps.map(p=>`<p>${p}</p>`).join('')}`).join('');
+$('#note').innerHTML='<h2>Note d’intention</h2>'+NOTE.map(p=>`<p>${p}</p>`).join('');
+
+
+}
+</script>
+</body>
+</html>
