@@ -242,7 +242,7 @@ const slot=(i,desc,bg,part=-1)=>`<div class="slot" style="--bg:${bg}"><b>IMAGE $
 $('#grid').innerHTML=P.map((p,i)=>`<button class="tile" data-i="${i}" aria-label="Publication ${i+1} : ${esc(p.ch)}, ${esc(p.t)}">${slot(i,p.img,p.bg)}<span class="n">${nn(i)}</span><svg class="cr" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="13" height="16" rx="3" fill="#fff"/><rect x="3" y="6" width="13" height="16" rx="3" fill="#fff" stroke="#0003"/></svg><em>${esc(p.ch).replace(/_/g,'_<wbr>')}</em></button>`).join('');
 
 /* images : si le fichier existe, il remplace l'emplacement */
-function loadImgs(root){root.querySelectorAll('img[data-img]').forEach(im=>{im.addEventListener('error',()=>{if(/\.jpg$/.test(im.src)){im.src=im.src.replace(/\.jpg$/,'.png')}else im.remove()});im.addEventListener('load',()=>{const s=im.closest('.slot');if(s){s.querySelectorAll('b,small').forEach(e=>e.style.visibility='hidden');const t=im.closest('.tile');if(t)t.classList.add('hasimg')}if(im.closest('#cloud'))$('#cloudSvg').remove()},{once:true});im.src=im.dataset.img;im.removeAttribute('data-img')})}
+function loadImgs(root){root.querySelectorAll('img[data-img]').forEach(im=>{im.addEventListener('error',()=>{if(im.src.includes('/img/')){im.src=im.src.replace('/img/','/')}else im.remove()});im.addEventListener('load',()=>{const s=im.closest('.slot');if(s){s.querySelectorAll('b,small').forEach(e=>e.style.visibility='hidden');const t=im.closest('.tile');if(t)t.classList.add('hasimg')}if(im.closest('#cloud'))$('#cloudSvg').remove()},{once:true});im.src=im.dataset.img;im.removeAttribute('data-img')})}
 loadImgs(document);
 
 /* ---------- CARROUSEL ---------- */
